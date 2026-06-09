@@ -1,0 +1,174 @@
+
+   Id ProcessName                Path                                                                                                                                             
+   -- -----------                ----                                                                                                                                             
+20380 AcerGAICameraW             C:\WINDOWS\System32\DriverStore\FileRepository\acergaicameracomponent.inf_amd64_96e61d1a348ad182\AcerGAICameraW.exe                              
+47348 Antigravity                C:\Users\DUMBRE\AppData\Local\Programs\antigravity\Antigravity.exe                                                                               
+47920 Antigravity                C:\Users\DUMBRE\AppData\Local\Programs\antigravity\Antigravity.exe                                                                               
+48028 Antigravity                C:\Users\DUMBRE\AppData\Local\Programs\antigravity\Antigravity.exe                                                                               
+37240 Antigravity                C:\Users\DUMBRE\AppData\Local\Programs\antigravity\Antigravity.exe                                                                               
+38612 Antigravity                C:\Users\DUMBRE\AppData\Local\Programs\antigravity\Antigravity.exe                                                                               
+46472 Antigravity                C:\Users\DUMBRE\AppData\Local\Programs\antigravity\Antigravity.exe                                                                               
+18840 AppActions                 C:\WINDOWS\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\AppActions.exe                                                                   
+ 8540 ApplicationFrameHost       C:\WINDOWS\system32\ApplicationFrameHost.exe                                                                                                     
+15600 AppMonitorPlugIn           C:\Program Files\Acer\User Experience Improvement Program Service\Plugin\AppMonitor\AppMonitorPlugIn.exe                                         
+36712 backgroundTaskHost         C:\WINDOWS\system32\backgroundTaskHost.exe                                                                                                       
+32212 backgroundTaskHost         C:\WINDOWS\system32\backgroundTaskHost.exe                                                                                                       
+39268 backgroundTaskHost         C:\WINDOWS\system32\backgroundTaskHost.exe                                                                                                       
+39088 backgroundTaskHost         C:\WINDOWS\system32\backgroundTaskHost.exe                                                                                                       
+31888 backgroundTaskHost         C:\WINDOWS\system32\backgroundTaskHost.exe                                                                                                       
+15336 backgroundTaskHost         C:\WINDOWS\system32\backgroundTaskHost.exe                                                                                                       
+ 8636 backgroundTaskHost         C:\WINDOWS\system32\backgroundTaskHost.exe                                                                                                       
+25584 backgroundTaskHost         C:\WINDOWS\system32\backgroundTaskHost.exe                                                                                                       
+18952 backgroundTaskHost         C:\WINDOWS\system32\backgroundTaskHost.exe                                                                                                       
+35500 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+36648 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+34544 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+35484 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+45456 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+46280 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+39124 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+40628 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+18752 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+21340 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+ 5264 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+12012 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+34332 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+34380 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+23568 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+31292 chrome                     C:\Program Files\Google\Chrome\Application\chrome.exe                                                                                            
+16804 cmd                        C:\WINDOWS\system32\cmd.exe                                                                                                                      
+41820 Code                       C:\Users\DUMBRE\AppData\Local\Programs\Microsoft VS Code\Code.exe                                                                                
+38856 Code                       C:\Users\DUMBRE\AppData\Local\Programs\Microsoft VS Code\Code.exe                                                                                
+46056 Code                       C:\Users\DUMBRE\AppData\Local\Programs\Microsoft VS Code\Code.exe                                                                                
+47828 Code                       C:\Users\DUMBRE\AppData\Local\Programs\Microsoft VS Code\Code.exe                                                                                
+47012 Code                       C:\Users\DUMBRE\AppData\Local\Programs\Microsoft VS Code\Code.exe                                                                                
+14456 Code                       C:\Users\DUMBRE\AppData\Local\Programs\Microsoft VS Code\Code.exe                                                                                
+ 5488 Code                       C:\Users\DUMBRE\AppData\Local\Programs\Microsoft VS Code\Code.exe                                                                                
+29120 Code                       C:\Users\DUMBRE\AppData\Local\Programs\Microsoft VS Code\Code.exe                                                                                
+36928 Code                       C:\Users\DUMBRE\AppData\Local\Programs\Microsoft VS Code\Code.exe                                                                                
+35168 Code                       C:\Users\DUMBRE\AppData\Local\Programs\Microsoft VS Code\Code.exe                                                                                
+10860 com.docker.backend         C:\Program Files\Docker\Docker\resources\com.docker.backend.exe                                                                                  
+ 2096 com.docker.backend         C:\Program Files\Docker\Docker\resources\com.docker.backend.exe                                                                                  
+14392 com.docker.build           C:\Program Files\Docker\Docker\resources\com.docker.build.exe                                                                                    
+23884 conhost                    C:\WINDOWS\system32\conhost.exe                                                                                                                  
+46044 conhost                    C:\WINDOWS\system32\conhost.exe                                                                                                                  
+48180 conhost                    C:\WINDOWS\system32\conhost.exe                                                                                                                  
+23784 conhost                    C:\WINDOWS\system32\conhost.exe                                                                                                                  
+ 2308 conhost                    C:\WINDOWS\system32\conhost.exe                                                                                                                  
+23492 conhost                    C:\WINDOWS\system32\conhost.exe                                                                                                                  
+23656 conhost                    C:\WINDOWS\system32\conhost.exe                                                                                                                  
+18620 crashpad_handler           C:\Program Files\WindowsApps\SpotifyAB.SpotifyMusic_1.290.451.0_x64__zpdnekdrzrea0\crashpad_handler.exe                                          
+13204 CrossDeviceResume          C:\WINDOWS\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\CrossDeviceResume.exe                                                            
+13876 CrossDeviceService         C:\Program Files\WindowsApps\MicrosoftWindows.CrossDevice_1.26032.83.0_x64__cw5n1h2txyewy\CrossDeviceService.exe                                 
+31068 DataExchangeHost           C:\Windows\System32\DataExchangeHost.exe                                                                                                         
+25620 dllhost                    C:\WINDOWS\system32\DllHost.exe                                                                                                                  
+38020 dllhost                    C:\WINDOWS\system32\DllHost.exe                                                                                                                  
+21852 dllhost                    C:\WINDOWS\system32\DllHost.exe                                                                                                                  
+24004 dllhost                    C:\WINDOWS\system32\DllHost.exe                                                                                                                  
+10600 Docker Desktop             C:\Program Files\Docker\Docker\frontend\Docker Desktop.exe                                                                                       
+21896 Docker Desktop             C:\Program Files\Docker\Docker\frontend\Docker Desktop.exe                                                                                       
+ 6860 Docker Desktop             C:\Program Files\Docker\Docker\Docker Desktop.exe                                                                                                
+10340 Docker Desktop             C:\Program Files\Docker\Docker\frontend\Docker Desktop.exe                                                                                       
+24112 docker-agent               C:\Program Files\Docker\cli-plugins\docker-agent.exe                                                                                             
+ 4224 docker-sandbox             C:\Program Files\Docker\cli-plugins\docker-sandbox.exe                                                                                           
+12416 explorer                   C:\WINDOWS\Explorer.EXE                                                                                                                          
+11168 GameInputRedistService     C:\Program Files\Microsoft GameInput\x64\GameInputRedistService.exe                                                                              
+15012 HostAppServiceUpdater      C:\Users\DUMBRE\AppData\Local\Host App Service\Engine\HostAppServiceUpdater.exe                                                                  
+10688 ipf_helper                 C:\WINDOWS\System32\DriverStore\FileRepository\ipf_cpu.inf_amd64_a232fd65d8604eb5\ipf_helper.exe                                                 
+42544 java                       C:\Program Files\Java\jdk-17\bin\java.exe                                                                                                        
+41576 java                       C:\Program Files\Java\jdk-17\bin\java.exe                                                                                                        
+11744 jucheck                    C:\Program Files (x86)\Common Files\Java\Java Update\jucheck.exe                                                                                 
+19964 jusched                    C:\Program Files (x86)\Common Files\Java\Java Update\jusched.exe                                                                                 
+12268 language_server            C:\Users\DUMBRE\AppData\Local\Programs\antigravity\resources\bin\language_server.exe                                                             
+38884 LockApp                    C:\WINDOWS\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe                                                                                
+18056 MicrosoftStartFeedProvider C:\Program Files\WindowsApps\Microsoft.StartExperiencesApp_1.264.3.0_x64__8wekyb3d8bbwe\MicrosoftStartFeedProvider\MicrosoftStartFeedProvider.exe
+14720 mscopilot_proxy            C:\Program Files (x86)\Microsoft\Copilot\Application\mscopilot_proxy.exe                                                                         
+25616 msedge                     C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe                                                                                     
+33812 msedge                     C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe                                                                                     
+21236 msedge                     C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe                                                                                     
+20556 msedge                     C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe                                                                                     
+21088 msedge                     C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe                                                                                     
+17048 msedgewebview2             C:\Program Files (x86)\Microsoft\EdgeWebView\Application\148.0.3967.83\msedgewebview2.exe                                                        
+16448 msedgewebview2             C:\Program Files (x86)\Microsoft\EdgeWebView\Application\148.0.3967.83\msedgewebview2.exe                                                        
+16400 msedgewebview2             C:\Program Files (x86)\Microsoft\EdgeWebView\Application\148.0.3967.83\msedgewebview2.exe                                                        
+21488 msedgewebview2             C:\Program Files (x86)\Microsoft\EdgeWebView\Application\148.0.3967.83\msedgewebview2.exe                                                        
+27176 msedgewebview2             C:\Program Files (x86)\Microsoft\EdgeWebView\Application\148.0.3967.83\msedgewebview2.exe                                                        
+26792 msedgewebview2             C:\Program Files (x86)\Microsoft\EdgeWebView\Application\148.0.3967.83\msedgewebview2.exe                                                        
+22868 msedgewebview2             C:\Program Files (x86)\Microsoft\EdgeWebView\Application\148.0.3967.83\msedgewebview2.exe                                                        
+12668 msedgewebview2             C:\Program Files (x86)\Microsoft\EdgeWebView\Application\148.0.3967.83\msedgewebview2.exe                                                        
+ 4776 msedgewebview2             C:\Program Files (x86)\Microsoft\EdgeWebView\Application\148.0.3967.83\msedgewebview2.exe                                                        
+ 2660 msedgewebview2             C:\Program Files (x86)\Microsoft\EdgeWebView\Application\148.0.3967.83\msedgewebview2.exe                                                        
+14564 msedgewebview2             C:\Program Files (x86)\Microsoft\EdgeWebView\Application\148.0.3967.83\msedgewebview2.exe                                                        
+16292 msedgewebview2             C:\Program Files (x86)\Microsoft\EdgeWebView\Application\148.0.3967.83\msedgewebview2.exe                                                        
+15696 msedgewebview2             C:\Program Files (x86)\Microsoft\EdgeWebView\Application\148.0.3967.83\msedgewebview2.exe                                                        
+15440 msedgewebview2             C:\Program Files (x86)\Microsoft\EdgeWebView\Application\148.0.3967.83\msedgewebview2.exe                                                        
+24452 msrdc                      C:\Program Files\WSL\msrdc.exe                                                                                                                   
+19860 NitroSense                 C:\Program Files\WindowsApps\ulictekinc.nitrosensefornotebook_5.0.1327.0_x64__nt9dgb7efx6bt\app\NitroSense.exe                                   
+20476 NitroSense                 C:\Program Files\WindowsApps\ulictekinc.nitrosensefornotebook_5.0.1327.0_x64__nt9dgb7efx6bt\app\NitroSense.exe                                   
+ 9068 NitroSense                 C:\Program Files\WindowsApps\ulictekinc.nitrosensefornotebook_5.0.1327.0_x64__nt9dgb7efx6bt\app\NitroSense.exe                                   
+11824 NitroSense                 C:\Program Files\WindowsApps\ulictekinc.nitrosensefornotebook_5.0.1327.0_x64__nt9dgb7efx6bt\app\NitroSense.exe                                   
+11548 nvcontainer                C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe                                                                                  
+11312 nvcontainer                C:\Program Files\NVIDIA Corporation\NvContainer\nvcontainer.exe                                                                                  
+15260 NVIDIA Overlay             C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe                                                                            
+16236 NVIDIA Overlay             C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe                                                                            
+14444 NVIDIA Overlay             C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe                                                                            
+13352 NVIDIA Overlay             C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe                                                                            
+14328 NVIDIA Overlay             C:\Program Files\NVIDIA Corporation\NVIDIA App\CEF\NVIDIA Overlay.exe                                                                            
+38260 OneDrive.Sync.Service      C:\Users\DUMBRE\AppData\Local\Microsoft\OneDrive\26.078.0426.0002\OneDrive.Sync.Service.exe                                                      
+42760 OpenConsole                c:\Users\DUMBRE\AppData\Local\Programs\Microsoft VS Code\f6cfa2ea24\resources\app\node_modules\node-pty\build\Release\conpty\OpenConsole.exe     
+ 9852 OpenConsole                c:\Users\DUMBRE\AppData\Local\Programs\Microsoft VS Code\f6cfa2ea24\resources\app\node_modules\node-pty\build\Release\conpty\OpenConsole.exe     
+18816 PhoneExperienceHost        C:\Program Files\WindowsApps\Microsoft.YourPhone_1.26032.102.0_x64__8wekyb3d8bbwe\PhoneExperienceHost.exe                                        
+43112 powershell                 C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe                                                                                        
+22736 powershell                 C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe                                                                                        
+19936 Rainmeter                  C:\Program Files\Rainmeter\Rainmeter.exe                                                                                                         
+19796 RtkAudUService64           C:\Windows\System32\DriverStore\FileRepository\realtekservice.inf_amd64_5585cd55bed009c8\RtkAudUService64.exe                                    
+12576 RtkUWP                     C:\Program Files\WindowsApps\RealtekSemiconductorCorp.RealtekAudioControl_1.52.362.0_x64__dt26b99r8h8gj\RtkUWP.exe                               
+20540 RuntimeBroker              C:\Windows\System32\RuntimeBroker.exe                                                                                                            
+17456 RuntimeBroker              C:\Windows\System32\RuntimeBroker.exe                                                                                                            
+24776 RuntimeBroker              C:\Windows\System32\RuntimeBroker.exe                                                                                                            
+41352 RuntimeBroker              C:\Windows\System32\RuntimeBroker.exe                                                                                                            
+24940 RuntimeBroker              C:\Windows\System32\RuntimeBroker.exe                                                                                                            
+ 4448 RuntimeBroker              C:\Windows\System32\RuntimeBroker.exe                                                                                                            
+ 4128 RuntimeBroker              C:\Windows\System32\RuntimeBroker.exe                                                                                                            
+ 8312 RuntimeBroker              C:\Windows\System32\RuntimeBroker.exe                                                                                                            
+12592 RuntimeBroker              C:\Windows\System32\RuntimeBroker.exe                                                                                                            
+10228 RuntimeBroker              C:\Windows\System32\RuntimeBroker.exe                                                                                                            
+13704 SearchHost                 C:\WINDOWS\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe                                                                   
+25172 ShellExperienceHost        C:\WINDOWS\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe                                                                  
+48224 ShellHost                  C:\WINDOWS\system32\shellhost.exe                                                                                                                
+27724 ShellHost                  C:\Windows\System32\ShellHost.exe                                                                                                                
+11296 sihost                     C:\WINDOWS\system32\sihost.exe                                                                                                                   
+34908 SnippingTool               C:\Program Files\WindowsApps\Microsoft.ScreenSketch_11.2602.47.0_x64__8wekyb3d8bbwe\SnippingTool\SnippingTool.exe                                
+33848 SnippingTool               C:\Program Files\WindowsApps\Microsoft.ScreenSketch_11.2602.47.0_x64__8wekyb3d8bbwe\SnippingTool\SnippingTool.exe                                
+18496 SpotifyLauncher            C:\Program Files\WindowsApps\SpotifyAB.SpotifyMusic_1.290.451.0_x64__zpdnekdrzrea0\SpotifyLauncher.exe                                           
+13708 StartMenuExperienceHost    C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe                                        
+20392 svchost                    C:\WINDOWS\system32\svchost.exe                                                                                                                  
+13764 svchost                    C:\WINDOWS\system32\svchost.exe                                                                                                                  
+26460 svchost                    C:\WINDOWS\system32\svchost.exe                                                                                                                  
+40588 svchost                    C:\WINDOWS\system32\svchost.exe                                                                                                                  
+32228 svchost                    C:\WINDOWS\system32\svchost.exe                                                                                                                  
+11384 svchost                    C:\WINDOWS\system32\svchost.exe                                                                                                                  
+ 6348 svchost                    C:\WINDOWS\system32\svchost.exe                                                                                                                  
+11392 svchost                    C:\WINDOWS\system32\svchost.exe                                                                                                                  
+11620 svchost                    C:\WINDOWS\system32\svchost.exe                                                                                                                  
+11536 svchost                    C:\WINDOWS\system32\svchost.exe                                                                                                                  
+34972 SystemSettings             C:\Windows\ImmersiveControlPanel\SystemSettings.exe                                                                                              
+11776 taskhostw                  C:\WINDOWS\system32\taskhostw.exe                                                                                                                
+18004 TextInputHost              C:\WINDOWS\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\TextInputHost.exe                                                                
+ 6188 UserOOBEBroker             C:\Windows\System32\oobe\UserOOBEBroker.exe                                                                                                      
+ 5368 WhatsApp.Root              C:\Program Files\WindowsApps\5319275A.WhatsAppDesktop_2.2616.100.0_x64__cv1g1gvanyjgm\WhatsApp.Root.exe                                          
+ 4116 WidgetBoard                C:\Program Files\WindowsApps\MicrosoftWindows.Client.WebExperience_526.1202.40.0_x64__cw5n1h2txyewy\WidgetBoard.exe                              
+14624 WidgetService              C:\Program Files\WindowsApps\Microsoft.WidgetsPlatformRuntime_1.6.18.0_x64__8wekyb3d8bbwe\WidgetService\WidgetService.exe                        
+16312 wsl                        C:\WINDOWS\System32\wsl.exe                                                                                                                      
+20696 wsl                        C:\WINDOWS\System32\wsl.exe                                                                                                                      
+ 4896 wsl                        C:\Program Files\WSL\wsl.exe                                                                                                                     
+14612 wsl                        C:\Program Files\WSL\wsl.exe                                                                                                                     
+23760 wslhost                    C:\Program Files\WSL\wslhost.exe                                                                                                                 
+23892 wslhost                    C:\Program Files\WSL\wslhost.exe                                                                                                                 
+ 7040 wslhost                    C:\Program Files\WSL\wslhost.exe                                                                                                                 
+23696 wslhost                    C:\Program Files\WSL\wslhost.exe                                                                                                                 
+24440 wslrelay                   C:\Program Files\WSL\wslrelay.exe                                                                                                                
+20132 YourPhoneAppProxy          C:\Program Files\WindowsApps\Microsoft.YourPhone_1.26032.102.0_x64__8wekyb3d8bbwe\YourPhoneAppProxy.exe                                          
+
+
+

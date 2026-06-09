@@ -1,0 +1,23 @@
+# Gradle
+.gradle/
+**/build/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# Local config
+local.properties
+
+# Kotlin
+.kotlin/
+
+# Logs
+*.log
+
+# Heap dumps
+*.hprof
+
+# OS files
+.DS_Store
+Thumbs.db

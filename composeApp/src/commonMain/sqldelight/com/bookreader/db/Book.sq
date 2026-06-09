@@ -1,0 +1,32 @@
+CREATE TABLE BookEntity (
+    id          TEXT NOT NULL PRIMARY KEY,
+    title       TEXT NOT NULL,
+    author      TEXT NOT NULL,
+    cover_url   TEXT,
+    file_path   TEXT,
+    file_type   TEXT NOT NULL,
+    minio_key   TEXT NOT NULL,
+    created_at  INTEGER NOT NULL
+);
+
+insertBook:
+INSERT OR REPLACE INTO BookEntity(id, title, author, cover_url, file_path, file_type, minio_key, created_at)
+VALUES (?, ?, ?, ?, ?, ?, ?, ?);
+
+getAllBooks:
+SELECT * FROM BookEntity ORDER BY created_at DESC;
+
+getBookById:
+SELECT * FROM BookEntity WHERE id = ?;
+
+updateFilePath:
+UPDATE BookEntity SET file_path = ? WHERE id = ?;
+
+getAllCachedPaths:
+SELECT file_path FROM BookEntity WHERE file_path IS NOT NULL;
+
+deleteBook:
+DELETE FROM BookEntity WHERE id = ?;
+
+deleteAllBooks:
+DELETE FROM BookEntity;
